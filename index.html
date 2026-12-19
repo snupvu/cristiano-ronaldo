@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristiano Ronaldo — Hồ Sơ & Tài Nguyên Mở (OER)</title>
+  <!-- Tải Tailwind CSS qua CDN cho bố cục responsive hiện đại -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tải font Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            pitch: {
+              950: '#070d16',
+              900: '#0d1726',
+              800: '#15243b',
+            },
+            accent: {
+              500: '#e11d48',
+              600: '#be123c',
+            },
+            gold: {
+              400: '#facc15',
+              500: '#eab308',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Hiệu ứng lưới sân cỏ tinh tế cho hero */
+    .pitch-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-rose-600 selection:text-white">
+
+  <!-- ==================== HEADER (CHỈ GẮN THÔNG TIN SINH VIÊN Ở ĐÂY & FOOTER) ==================== -->
+  <header class="sticky top-0 z-40 bg-pitch-950/95 backdrop-blur border-b border-white/10 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm">
+        <span class="inline-flex items-center gap-1.5 rounded-full bg-rose-600/20 border border-rose-500/40 px-2.5 py-0.5 font-semibold text-rose-200">
+          OER Web Project
+        </span>
+        <span class="font-semibold text-white">Nguyễn Minh Dũng</span>
+        <span class="text-slate-400">•</span>
+        <span class="text-slate-300">MSV: <strong class="font-medium text-white">261052805635</strong></span>
+        <span class="text-slate-400">•</span>
+        <span class="text-slate-300">Lớp: <strong class="font-medium text-white">MED1-2610528.01</strong></span>
+      </div>
+
+      <!-- Điều hướng 4 mục theo đúng bố cục -->
+      <nav aria-label="Điều hướng chính" class="flex flex-wrap items-center gap-1 sm:gap-2 text-xs sm:text-sm">
+        <a href="#gioi-thieu" class="px-3 py-1.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white transition">Giới thiệu</a>
+        <a href="#tieu-su" class="px-3 py-1.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white transition">Tiểu sử</a>
+        <a href="#thanh-tich" class="px-3 py-1.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white transition">Thành tích</a>
+        <a href="#di-san" class="px-3 py-1.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white transition">Di sản</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. GIỚI THIỆU ==================== -->
+    <section id="gioi-thieu" class="relative overflow-hidden bg-pitch-950 text-white pitch-grid border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-medium text-amber-300 border border-white/10">
+            <span>Tài nguyên giáo dục mở (OER) — Minh họa bằng hình ảnh</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Cristiano Ronaldo
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-rose-400 via-amber-300 to-white mt-1">
+              Biểu Tượng Bóng Đá Hiện Đại
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Trang web giới thiệu hành trình thi đấu, dấu mốc sự nghiệp và tầm ảnh hưởng của Cristiano Ronaldo — tiền đạo bóng đá người Bồ Đào Nha nổi tiếng với cường độ tập luyện bền bỉ, khả năng thích nghi qua nhiều giải đấu và bản năng ghi bàn ổn định qua hơn hai thập kỷ.
+          </p>
+
+          <!-- Thống kê tổng quan -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-2 max-w-xl">
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5 sm:p-4">
+              <div class="text-xl sm:text-2xl font-bold text-white">5</div>
+              <div class="text-xs text-slate-300 mt-0.5">Quả bóng vàng</div>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5 sm:p-4">
+              <div class="text-xl sm:text-2xl font-bold text-amber-300">5</div>
+              <div class="text-xs text-slate-300 mt-0.5">UEFA Champions League</div>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-3.5 sm:p-4">
+              <div class="text-xl sm:text-2xl font-bold text-rose-400">900+</div>
+              <div class="text-xs text-slate-300 mt-0.5">Bàn thắng sự nghiệp</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Khung hình ảnh mở ở phần Giới thiệu (CC0 / Public Domain placeholder) -->
+        <div class="lg:col-span-5">
+          <figure class="rounded-2xl bg-pitch-900 border border-white/15 overflow-hidden shadow-2xl">
+            <div class="relative aspect-[4/3] bg-pitch-800">
+              <img
+                id="hero-img"
+                src="https://placehold.co/800x600/15243b/f8fafc?text=CR7+OER+CC0+Placeholder"
+                data-fallback-svg="hero"
+                alt="Minh họa cầu thủ bóng đá Cristiano Ronaldo trong khung tài nguyên mở CC0"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 rounded-lg bg-emerald-600/90 text-white text-xs font-semibold px-2.5 py-1">
+                CC0 1.0 — Phạm vi công cộng
+              </span>
+            </div>
+            <figcaption class="p-4 text-xs text-slate-300 space-y-1.5 bg-pitch-900">
+              <div class="font-semibold text-white">Nguồn: Khung ảnh OER (Wikimedia Commons / Fallback SVG CC0)</div>
+              <p class="leading-relaxed">
+                <strong>Giấy phép:</strong> CC0 1.0 Universal. <strong>Phạm vi sử dụng:</strong> Được phép sao chép, chỉnh sửa, phân phối và sử dụng cho cả mục đích phi thương mại lẫn thương mại mà không bắt buộc ghi công.
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. TIỂU SỬ ==================== -->
+    <section id="tieu-su" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 lg:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Phần 02</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Tiểu Sử & Chặng Đường Thi Đấu</h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-md">
+          Từ đảo Madeira đến các sân khấu lớn nhất châu Âu và châu Á, sự nghiệp của Ronaldo gắn liền với quá trình tái định nghĩa vai trò tiền đạo cánh.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+            <div class="flex items-center justify-between text-xs font-semibold text-rose-600 mb-1">
+              <span>2002 – 2003</span>
+              <span>Bồ Đào Nha</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Khởi đầu tại Sporting CP</h3>
+            <p class="text-slate-600 text-sm sm:text-base mt-1.5 leading-relaxed">
+              Sinh năm 1985 tại Funchal, Madeira, Cristiano Ronaldo trưởng thành từ lò đào tạo Sporting CP. Kỹ thuật rê dắt tốc độ và sự tự tin trong các pha một đối một nhanh chóng thu hút sự chú ý của các tuyển trạch viên hàng đầu.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+            <div class="flex items-center justify-between text-xs font-semibold text-rose-600 mb-1">
+              <span>2003 – 2018</span>
+              <span>Anh & Tây Ban Nha</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Đỉnh cao cùng Manchester United và Real Madrid</h3>
+            <p class="text-slate-600 text-sm sm:text-base mt-1.5 leading-relaxed">
+              Tại Manchester United, anh hoàn thiện tư duy chiến thuật và giành danh hiệu Champions League đầu tiên. Chuyển sang Real Madrid năm 2009, anh bước vào giai đoạn bùng nổ hiệu suất ghi bàn, thiết lập hàng loạt kỷ lục tại La Liga và đấu trường châu Âu.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+            <div class="flex items-center justify-between text-xs font-semibold text-rose-600 mb-1">
+              <span>2018 – Hiện tại</span>
+              <span>Ý, Anh & Ả Rập Xê Út</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Bản lĩnh thích nghi và đội trưởng ĐTQG</h3>
+            <p class="text-slate-600 text-sm sm:text-base mt-1.5 leading-relaxed">
+              Sau quãng thời gian thi đấu tại Juventus và trở lại Manchester United, Ronaldo tiếp tục duy trì nhịp độ thi đấu ở Al-Nassr cũng như vai trò thủ lĩnh của đội tuyển Bồ Đào Nha tại các giải đấu lớn.
+            </p>
+          </div>
+        </div>
+
+        <!-- Hình ảnh tiểu sử sử dụng giấy phép CC BY 4.0 (chỉ yêu cầu ghi công tác giả) -->
+        <div class="lg:col-span-5">
+          <figure class="rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] bg-slate-100">
+              <img
+                id="bio-img"
+                src="https://placehold.co/800x600/0f172a/e2e8f0?text=CC+BY+4.0+Timeline"
+                data-fallback-svg="bio"
+                alt="Sơ đồ minh họa hành trình sự nghiệp bóng đá của Cristiano Ronaldo"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 rounded-lg bg-sky-700 text-white text-xs font-semibold px-2.5 py-1">
+                CC BY 4.0 — Ghi công tác giả
+              </span>
+            </div>
+            <figcaption class="p-4 text-xs text-slate-600 space-y-1.5">
+              <div class="font-semibold text-slate-900">Nguồn: Bộ sưu tập OER Tiểu sử (Wikimedia Commons / Fallback SVG)</div>
+              <p class="leading-relaxed">
+                <strong>Giấy phép:</strong> CC BY 4.0. <strong>Phạm vi sử dụng:</strong> Chỉ yêu cầu ghi công tác giả/nguồn; cho phép chia sẻ và chỉnh sửa (kể cả mục đích thương mại) miễn giữ nguyên thông tin ghi công.
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. THÀNH TÍCH ==================== -->
+    <section id="thanh-tich" class="bg-slate-100 border-y border-slate-200 py-14 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Phần 03</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Thành Tích & Dấu Mốc Nổi Bật</h2>
+          </div>
+          <p class="text-sm text-slate-600 max-w-md">
+            Tổng hợp các cột mốc tiêu biểu ở cấp độ cá nhân, câu lạc bộ và đội tuyển quốc gia.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+          <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-base font-bold text-slate-900 mb-3">Danh hiệu cá nhân</h3>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span> 5 Quả bóng vàng (Ballon d'Or)</li>
+              <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span> Nhiều danh hiệu Chiếc giày vàng châu Âu</li>
+              <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span> Vua phá lưới lịch sử UEFA Champions League</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-base font-bold text-slate-900 mb-3">Cấp câu lạc bộ</h3>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><span class="text-rose-600 font-bold">•</span> 5 chức vô địch UEFA Champions League</li>
+              <li class="flex items-start gap-2"><span class="text-rose-600 font-bold">•</span> Vô địch quốc gia tại Anh, Tây Ban Nha và Ý</li>
+              <li class="flex items-start gap-2"><span class="text-rose-600 font-bold">•</span> Nhiều cúp quốc nội và Siêu cúp</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-base font-bold text-slate-900 mb-3">Đội tuyển Bồ Đào Nha</h3>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span> Vô địch UEFA Euro 2016</li>
+              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span> Vô địch UEFA Nations League 2019</li>
+              <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span> Kỷ lục số trận và bàn thắng quốc tế nam</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Khu vực thực hành giấy phép mở: CC BY 4.0 vs CC BY-NC-ND 4.0 -->
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-200">
+            <div>
+              <h3 class="text-lg font-bold text-slate-900">Thư Viện Hình Ảnh OER & Kiểm Soát Phạm Vi Giấy Phép</h3>
+              <p class="text-sm text-slate-600 mt-1">
+                Minh họa đúng giới hạn pháp lý: ảnh <strong>CC BY 4.0</strong> cho phép áp dụng hiệu ứng/chỉnh sửa phái sinh khi ghi công; ảnh <strong>CC BY-NC-ND 4.0</strong> luôn giữ nguyên bản và khóa mọi thao tác chỉnh sửa phái sinh.
+              </p>
+            </div>
+            <!-- Bộ lọc minh họa chỉ tác động lên ảnh CC BY 4.0 -->
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Bộ lọc ảnh CC BY 4.0">
+              <button type="button" data-filter="none" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white transition">
+                Nguyên bản
+              </button>
+              <button type="button" data-filter="grayscale(100%) contrast(115%)" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                Đen trắng (chỉ CC BY)
+              </button>
+              <button type="button" data-filter="saturate(145%) contrast(108%)" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                Tăng tương phản (chỉ CC BY)
+              </button>
+            </div>
+          </div>
+
+          <div id="license-status" class="mt-4 rounded-xl bg-sky-50 border border-sky-200 px-4 py-2.5 text-xs sm:text-sm text-sky-900">
+            Đang áp dụng trạng thái: <strong>Nguyên bản</strong>. Ảnh CC BY-NC-ND 4.0 luôn được khóa chỉnh sửa phái sinh.
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+            <!-- Thẻ 1: Chỉ yêu cầu ghi công tác giả (CC BY 4.0) -->
+            <figure class="rounded-2xl border border-sky-200 bg-slate-50 overflow-hidden flex flex-col">
+              <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
+                <img
+                  id="cc-by-img"
+                  src="https://placehold.co/800x500/0f172a/38bdf8?text=CC+BY+4.0+Attribution+Only"
+                  data-fallback-svg="ccby"
+                  alt="Hình ảnh minh họa thành tích ghi bàn — Giấy phép CC BY 4.0"
+                  class="w-full h-full object-cover transition duration-300"
+                />
+                <span class="absolute top-3 left-3 rounded-lg bg-sky-700 text-white text-xs font-semibold px-2.5 py-1">
+                  CC BY 4.0 — Chỉ ghi công tác giả
+                </span>
+              </div>
+              <figcaption class="p-4 text-xs text-slate-700 space-y-1.5 flex-1">
+                <div class="font-bold text-slate-900 text-sm">Nội dung chia sẻ chỉ yêu cầu ghi công tác giả</div>
+                <p><strong>Nguồn:</strong> Kho tư liệu mở thể thao (Wikimedia Commons / Fallback SVG CC BY 4.0).</p>
+                <p><strong>Phạm vi:</strong> Được chia sẻ, chỉnh sửa, tạo tác phẩm phái sinh và khai thác thương mại miễn ghi công đúng tác giả/nguồn.</p>
+              </figcaption>
+            </figure>
+
+            <!-- Thẻ 2: CC BY-NC-ND 4.0 (Ghi công, phi thương mại, không sản phẩm phái sinh) -->
+            <figure class="rounded-2xl border border-amber-300 bg-amber-50/40 overflow-hidden flex flex-col">
+              <div class="relative aspect-[16/10] bg-pitch-900 overflow-hidden">
+                <img
+                  id="cc-by-nc-nd-img"
+                  src="https://placehold.co/800x500/15243b/fde047?text=CC+BY-NC-ND+4.0+Locked"
+                  data-fallback-svg="ccbyncnd"
+                  alt="Hình ảnh minh họa khoảnh khắc vinh danh — Giấy phép CC BY-NC-ND 4.0"
+                  class="w-full h-full object-cover"
+                />
+                <span class="absolute top-3 left-3 rounded-lg bg-amber-600 text-white text-xs font-semibold px-2.5 py-1">
+                  CC BY-NC-ND 4.0 — Khóa phái sinh
+                </span>
+                <span class="absolute bottom-3 right-3 rounded-md bg-black/75 text-amber-200 text-[11px] font-medium px-2 py-0.5">
+                  No Derivatives (ND)
+                </span>
+              </div>
+              <figcaption class="p-4 text-xs text-slate-700 space-y-1.5 flex-1">
+                <div class="font-bold text-slate-900 text-sm">Nội dung ghi công, phi thương mại, không có sản phẩm phái sinh</div>
+                <p><strong>Nguồn:</strong> Kho tư liệu mở có hạn chế (Wikimedia Commons / Fallback SVG CC BY-NC-ND 4.0).</p>
+                <p><strong>Phạm vi:</strong> Chỉ được chia sẻ nguyên bản cho mục đích <em>phi thương mại</em> và <em>ghi công tác giả</em>; <strong>không</strong> cắt ghép, lọc màu hay tạo sản phẩm phái sinh.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. DI SẢN ==================== -->
+    <section id="di-san" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Phần 04</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Di Sản & Chuẩn Mực Chuyên Nghiệp</h2>
+          </div>
+
+          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+            Di sản của Cristiano Ronaldo không chỉ nằm ở số lượng bàn thắng hay danh hiệu mà còn ở văn hóa duy trì thể trạng đỉnh cao. Cách anh quản lý giấc ngủ, dinh dưỡng, khối lượng tập luyện và khả năng tự làm mới lối chơi đã trở thành thước đo tham chiếu cho thế hệ cầu thủ kế cận.
+          </p>
+
+          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+            Bên ngoài sân cỏ, hình ảnh của anh gắn liền với các hoạt động thiện nguyện, hỗ trợ cộng đồng và sức lan tỏa toàn cầu của bóng đá hiện đại.
+          </p>
+
+          <!-- Ghi chú minh bạch về mâu thuẫn trong đề bài gốc -->
+          <div class="rounded-2xl bg-slate-900 text-slate-200 p-5 border border-slate-800 space-y-2">
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-300">
+              Ghi chú biên tập & đối chiếu đề bài OER
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed text-slate-300">
+              Trong nội dung đề bài gốc có xuất hiện cụm từ nhầm lẫn <em>"Nội dung trang web về bóng chuyền"</em>, tuy nhiên chủ đề đã chọn ngay từ đầu là cầu thủ bóng đá <strong>Cristiano Ronaldo</strong>. Trang web thống nhất triển khai đúng chủ đề bóng đá (Cristiano Ronaldo), áp dụng tài nguyên mở (OER) ở mảng hình ảnh và tự biên soạn phần văn bản không gán tác giả cá nhân vào từng đoạn.
+            </p>
+          </div>
+        </div>
+
+        <!-- Canvas minh họa biểu đồ phong độ / chỉ số tham khảo (không phải ảnh ND bị khóa) -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-sm font-bold text-slate-900">Biểu đồ minh họa mức độ đóng góp (Canvas)</h3>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Tự tạo / OER</span>
+            </div>
+            <div class="w-full h-56 rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
+              <canvas id="legacy-canvas"></canvas>
+            </div>
+            <p class="text-xs text-slate-500 mt-3">
+              Biểu đồ trực quan hóa tương đối các khía cạnh sự nghiệp (dùng cho mục đích học tập, không phải số liệu thống kê chính thức).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (CHỈ GẮN THÔNG TIN SINH VIÊN Ở ĐÂY & HEADER) ==================== -->
+  <footer class="bg-pitch-950 text-slate-300 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="space-y-1">
+        <div class="font-semibold text-white">
+          Sinh viên thực hiện: Nguyễn Minh Dũng — MSV: 261052805635 — Lớp: MED1-2610528.01
+        </div>
+        <div class="text-slate-400">
+          Bài tập thiết kế trang web sử dụng tài nguyên tài liệu mở (OER - hình ảnh) • Chủ đề: Cristiano Ronaldo.
+        </div>
+      </div>
+      <a href="#gioi-thieu" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium transition">
+        Lên đầu trang
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * Tạo ảnh SVG dự phòng dạng Data URL (chỉ dùng khi ảnh placeholder/mạng lỗi)
+     * để đảm bảo trang luôn hiển thị đẹp mắt và không bị vỡ khung.
+     */
+    function buildFallbackSvg(variant) {
+      const palettes = {
+        hero: { bg1: '#0d1726', bg2: '#be123c', badge: 'CC0 1.0', label: 'CRISTIANO RONALDO • OER' },
+        bio: { bg1: '#0f172a', bg2: '#0369a1', badge: 'CC BY 4.0', label: 'HÀNH TRÌNH SỰ NGHIỆP' },
+        ccby: { bg1: '#0c4a6e', bg2: '#0284c7', badge: 'CC BY 4.0', label: 'GHI CÔNG TÁC GIẢ' },
+        ccbyncnd: { bg1: '#1e293b', bg2: '#d97706', badge: 'CC BY-NC-ND 4.0', label: 'NGUYÊN BẢN • KHÔNG PHÁI SINH' }
+      };
+      const p = palettes[variant] || palettes.hero;
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${p.bg1}"/>
+              <stop offset="100%" stop-color="${p.bg2}"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="520" fill="url(#g)"/>
+          <circle cx="660" cy="120" r="140" fill="rgba(255,255,255,0.08)"/>
+          <circle cx="140" cy="430" r="180" fill="rgba(255,255,255,0.06)"/>
+          <text x="56" y="220" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">${p.label}</text>
+          <text x="56" y="275" fill="rgba(255,255,255,0.85)" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">Giấy phép mở: ${p.badge}</text>
+        </svg>
+      `.trim();
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    // Gắn xử lý lỗi ảnh an toàn cho toàn bộ <img>
+    function initImageFallbacks() {
+      const imgs = document.querySelectorAll('img[data-fallback-svg]');
+      imgs.forEach((img) => {
+        const key = img.getAttribute('data-fallback-svg');
+        img.addEventListener('error', () => {
+          try {
+            if (img.dataset.fallbackApplied === '1') return;
+            img.dataset.fallbackApplied = '1';
+            img.src = buildFallbackSvg(key);
+          } catch (err) {
+            console.error('Lỗi tải ảnh dự phòng:', err);
+          }
+        });
+      });
+    }
+
+    // Điều khiển bộ lọc chỉ áp dụng cho ảnh CC BY 4.0 (tôn trọng ND của CC BY-NC-ND 4.0)
+    function initLicenseFilters() {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const ccByImg = document.getElementById('cc-by-img');
+      const statusBox = document.getElementById('license-status');
+
+      if (!buttons.length || !ccByImg || !statusBox) return;
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filterValue = btn.getAttribute('data-filter') || 'none';
+          const label = btn.textContent.trim();
+
+          // Cập nhật trạng thái nút
+          buttons.forEach((b) => {
+            b.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+          });
+          btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white transition';
+
+          // Chỉ chỉnh sửa ảnh CC BY 4.0
+          ccByImg.style.filter = filterValue;
+
+          // Ảnh CC BY-NC-ND 4.0 luôn giữ nguyên bản
+          statusBox.innerHTML =
+            `Đang áp dụng <strong>${label}</strong> cho ảnh <strong>CC BY 4.0</strong>. Ảnh <strong>CC BY-NC-ND 4.0</strong> giữ nguyên bản (không chỉnh sửa phái sinh).`;
+        });
+      });
+    }
+
+    // Vẽ biểu đồ cột responsive trên Canvas ở mục Di sản
+    function drawLegacyCanvas() {
+      const canvas = document.getElementById('legacy-canvas');
+      if (!canvas) return;
+      const parent = canvas.parentElement;
+      if (!parent) return;
+
+      try {
+        const dpr = window.devicePixelRatio || 1;
+        const width = parent.clientWidth;
+        const height = parent.clientHeight;
+        canvas.width = Math.max(1, Math.floor(width * dpr));
+        canvas.height = Math.max(1, Math.floor(height * dpr));
+
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+        ctx.scale(dpr, dpr);
+        ctx.clearRect(0, 0, width, height);
+
+        const metrics = [
+          { label: 'Ghi bàn', value: 96, color: '#e11d48' },
+          { label: 'Thể lực', value: 98, color: '#0f172a' },
+          { label: 'Đội tuyển', value: 92, color: '#0284c7' },
+          { label: 'Ảnh hưởng', value: 99, color: '#d97706' }
+        ];
+
+        const padX = 24;
+        const padBottom = 36;
+        const padTop = 28;
+        const chartH = height - padTop - padBottom;
+        const gap = 16;
+        const barW = Math.max(24, (width - padX * 2 - gap * (metrics.length - 1)) / metrics.length);
+
+        // Đường kẻ ngang nền
+        ctx.strokeStyle = '#e2e8f0';
+        ctx.lineWidth = 1;
+        for (let i = 0; i <= 4; i++) {
+          const y = padTop + (chartH / 4) * i;
+          ctx.beginPath();
+          ctx.moveTo(padX, y);
+          ctx.lineTo(width - padX, y);
+          ctx.stroke();
+        }
+
+        metrics.forEach((m, idx) => {
+          const x = padX + idx * (barW + gap);
+          const barH = (m.value / 100) * chartH;
+          const y = padTop + chartH - barH;
+
+          ctx.fillStyle = m.color;
+          ctx.beginPath();
+          ctx.roundRect(x, y, barW, barH, [8, 8, 0, 0]);
+          ctx.fill();
+
+          ctx.fillStyle = '#0f172a';
+          ctx.font = '700 12px Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(String(m.value), x + barW / 2, y - 8);
+
+          ctx.fillStyle = '#475569';
+          ctx.font = '600 11px Inter, sans-serif';
+          ctx.fillText(m.label, x + barW / 2, height - 12);
+        });
+      } catch (err) {
+        console.error('Lỗi vẽ biểu đồ canvas:', err);
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initImageFallbacks();
+      initLicenseFilters();
+      drawLegacyCanvas();
+    });
+    window.addEventListener('resize', drawLegacyCanvas);
+  </script>
+</body>
+</html>
